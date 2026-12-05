@@ -1,6 +1,6 @@
 cask "tidymint" do
-  version "1.0.0"
-  sha256 "bdb905c0e96d703447f0bb2ace4dfe0a7854cc6e2b38f1a9e6072384f525fafd"
+  version "1.0.1"
+  sha256 "745f73d0a0e471952e8225fdfacbd774837343847ae84806d3658107614c167d"
 
   url "https://github.com/HaiTrung-Workspace/tidymint/releases/download/v#{version}/Tidymint.zip"
   name "Tidymint"
@@ -12,6 +12,7 @@ cask "tidymint" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Tidymint.app"
