@@ -1,6 +1,6 @@
 cask "tidymint" do
-  version "1.0.4"
-  sha256 "4f5f3a1c2db359c6f4b71bfb9de05e3d82a8d68b0f750213275243367004e86e"
+  version "1.0.5"
+  sha256 "9513bbaf290815fc5970c8cd3ac75bed988201617db6815dc9993f60b19ab70d"
 
   url "https://github.com/HaiTrung-Workspace/tidymint/releases/download/v#{version}/Tidymint.zip"
   name "Tidymint"
